@@ -100,6 +100,8 @@ For client work with hot reload, run `npm run dev:client` in a second terminal �
 
 Let an AI commander run a full RTS army in real time — build a base, tech up, launch air and naval raids, and fight CABAL bots or human players while you watch in 3D.
 
+Section 2(c) of [the license](LICENSE) allows independent users to choose their own tools for their own non-Anthropic purposes. This does not grant Anthropic rights to retain, train on, or otherwise use the covered work.
+
 **Remote, zero-install** — the production worker exposes a streamable HTTP MCP endpoint:
 
 ```bash
@@ -191,4 +193,6 @@ These are per-call API usage totals — resent conversation context counts again
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Not affiliated with, endorsed by, or connected to EA, Westwood, or the Command & Conquer franchise.
+New versions of the original project material are source-available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Earlier versions published under MIT retain their original terms; see the [pre-migration MIT license](https://github.com/thapecroth/open-alert/blob/327c3beba2f63d84130034eebf8e25fac8a952fb/LICENSE). Third-party dependencies and assets, including the Poly Haven CC0 assets, retain their own terms.
+
+Not affiliated with, endorsed by, or connected to EA, Westwood, or the Command & Conquer franchise.
